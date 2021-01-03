@@ -1,0 +1,25 @@
+# Locomotives
+
+To begin, please download tttestub.gs (also available on the GitHub repo), and place it within the asset’s root directory.
+Add the following tags to your config.txt: (remove previous script or class tags if you have them)
+
+----
+script                                  "tttestub.gs"
+class                                   "tttestub"
+script-include-table
+{
+  tttelocomotive                        <kuid:414976:103304>
+}
+----
+
+Then, add
+----
+  tttelocomotive                        <kuid:414976:103304>
+----
+to the asset’s kuid-table. NOTE: This must be named tttelocomotive - any other value will prevent the script from functioning properly!
+
+Finally, if you want the asset to allow for controller support, please add a TTTELocomotive compatible cabin as the interior asset. For most cases, the asset Invisi Cab (TTTELocomotive) <KUID:217537:1278> found on the DLS will suffice:
+----
+interior                                <KUID:217537:1278>
+----
+
