@@ -1,0 +1,22 @@
+Most of TTTELocomotive’s features are enabled in the extensions container.
+If your config.txt doesn’t already have an extensions container, please add one.
+
+----
+extensions
+{
+
+}
+----
+
+Within this container, you should place the relevant tags for the featureset you wish to have according to the specifications below.
+
+### IMPORTANT
+
+In future, we may need to make drastic changes to how the extensions container is structured. We’d rather not require content creators to restructure their config every time an extensions container change is made, so we ask that you please always add the _ttte-compat-version_ tag to your config files. This tag will be used in future updates to determine what version of the script your extensions container was built for, and will prevent any deprecations from messing up your assets. Note: this tag does NOT change the version of TTTELocomotive used by your content, and it does not in any way affect what features your content will have. All TTTELocomotive-spec conformant assets will update regardless of this tag. It is simply used to determine what version of this guide you followed, so we can prevent content errors.
+
+
+Add the following tag to your extensions container (the value below will always align with the rest of the document you’re reading; it will be updated along with any spec modifications)
+----
+   ttte-compat-version                1
+
+----
